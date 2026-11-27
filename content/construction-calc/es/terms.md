@@ -1,6 +1,6 @@
 # Términos de uso de Calculadora de Pies y Pulgadas
 
-**Fecha de entrada en vigor:** 7 de noviembre de 2026
+**Fecha de entrada en vigor:** 28 de noviembre de 2026
 
 **Contacto:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
@@ -21,20 +21,22 @@ No puedes revender, rentar ni redistribuir la app, ni intentar evadir sus verifi
 Todas las funciones de la app requieren un plan activo o una prueba gratis. Hay dos planes:
 
 - **Anual:** una suscripción de renovación automática que da acceso a la calculadora y a todas las herramientas por un año a la vez.
-- **De por vida:** una compra única que da acceso a la calculadora y a todas las herramientas, sin renovaciones. De por vida incluye Compartir en familia, así que los miembros de tu grupo de Compartir en familia de Apple también pueden usarla. El plan Anual no incluye Compartir en familia.
+- **Semanal:** una suscripción de renovación automática que da acceso a la calculadora y a todas las herramientas por una semana a la vez. No incluye prueba gratis.
+
+Ningún plan incluye Compartir en familia. **Compras anteriores:** De por vida, una compra única que vendían versiones anteriores de la app, ya no está a la venta. Si la compraste, sigue dando acceso a la calculadora y a todas las herramientas, sin renovaciones, incluido Compartir en familia si lo tenía.
 
 El precio, el periodo de cobro y cualquier prueba gratis se muestran en la app antes de que confirmes una compra. Los precios los fija el App Store en tu moneda local, pueden incluir impuestos locales y son los que ves al comprar.
 
 **Prueba gratis.** El plan Anual incluye 7 días de prueba gratis para nuevos suscriptores que califiquen. Apple decide quién califica; en general, una prueba por cuenta de Apple para la suscripción de esta app. Cuando termina la prueba, empieza la suscripción Anual y se te cobra, a menos que canceles **al menos 24 horas antes de que termine la prueba**. Si permites las notificaciones, la app puede avisarte 2 días antes de que termine la prueba.
 
-**Pago y renovación automática.** El pago se carga a tu cuenta de Apple cuando confirmas una compra o cuando termina una prueba gratis. La suscripción Anual se renueva automáticamente cada año al precio vigente, a menos que la canceles al menos 24 horas antes de que termine el periodo actual. La renovación se cobra a tu cuenta dentro de las 24 horas previas al final del periodo. Si un precio cambia, Apple te avisa con anticipación y te pide tu aceptación cuando sus reglas lo exigen. Si falla el pago de una renovación, Apple lo vuelve a intentar y conservas el acceso hasta 16 días mientras tanto.
+**Pago y renovación automática.** El pago se carga a tu cuenta de Apple cuando confirmas una compra o cuando termina una prueba gratis. La suscripción Anual se renueva automáticamente cada año, y la Semanal cada semana, al precio vigente, a menos que la canceles al menos 24 horas antes de que termine el periodo actual. La renovación se cobra a tu cuenta dentro de las 24 horas previas al final del periodo. Si un precio cambia, Apple te avisa con anticipación y te pide tu aceptación cuando sus reglas lo exigen. Si falla el pago de una renovación, Apple lo vuelve a intentar y conservas el acceso hasta 16 días mientras tanto.
 
 **Cancelar.** Cancela en tu cuenta de Apple, no eliminando la app:
 
 - En tu iPhone o iPad, abre **Configuración**, toca tu nombre y luego **Suscripciones**, elige la app y toca **Cancelar suscripción**.
 - O, en la app, abre **Configuración → Tu plan → Administrar suscripción**.
 
-Eliminar la app no cancela una suscripción. Después de cancelar, conservas el acceso hasta el final del periodo que ya pagaste. Comprar De por vida no cancela una suscripción Anual; cancela tú el plan Anual para que no se renueve.
+Eliminar la app no cancela una suscripción. Después de cancelar, conservas el acceso hasta el final del periodo que ya pagaste. Una compra De por vida anterior no cancela una suscripción; cancela tú la suscripción para que no se renueve.
 
 **Restaurar.** Los planes pertenecen a la cuenta de Apple con la que se compraron, no al inicio de sesión opcional de la app. En un iPhone o iPad nuevo, o después de reinstalar, inicia sesión con la misma cuenta de Apple y toca **Restaurar** en la pantalla de planes, o ve a **Configuración → Tu plan → Restaurar compras**.
 
@@ -42,7 +44,7 @@ Eliminar la app no cancela una suscripción. Después de cancelar, conservas el 
 
 **Verificación de tu plan.** La app revisa tu plan al abrirse. Sin conexión, usa la última respuesta que guardó. Comprar, restaurar y la primera verificación requieren conexión a internet.
 
-**Cuando termina un plan.** Cuando termina una suscripción o una prueba, o se reembolsa una compra, la app muestra la pantalla de planes hasta que te suscribas, compres De por vida o restaures un plan activo. Tu historial y tus ajustes se quedan en tu dispositivo.
+**Cuando termina un plan.** Cuando termina una suscripción o una prueba, o se reembolsa una compra, la app muestra la pantalla de planes hasta que te suscribas o restaures un plan activo o una compra De por vida anterior. Tu historial y tus ajustes se quedan en tu dispositivo.
 
 **Cambios a los planes.** Podemos cambiar los planes, los precios o las ofertas de prueba para compras nuevas. Los cambios para suscriptores actuales se hacen a través de Apple, según sus reglas y avisos.
 
