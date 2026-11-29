@@ -182,7 +182,8 @@ def check_native(docs):
             assert phrase in scanner[key], f'pdf-scanner/{key}: lost the 1.2.0 plan or signing wording: {phrase}'
     for key, text in scanner.items():
         assert not re.search(r'3-day free trial|3 free exports|free for your first|\bSigner\b|\beSign\b|legally binding'
-                             r"|instead of Weekly only if|If the Weekly plan can't be loaded", text, re.I), \
+                             r"|instead of Weekly only if|If the Weekly plan can't be loaded|grace period|16 days|may also give it to RevenueCat"
+                             r'|offers Weekly and Lifetime|or a one-time Lifetime purchase', text, re.I), \
             f'pdf-scanner/{key}: 1.1.0 plan wording or a banned signing word'
         assert not re.search(r'digital signature', text.replace('not a certificate-based digital signature', ''), re.I), \
             f'pdf-scanner/{key}: "digital signature" outside "not a certificate-based digital signature"'

@@ -29,7 +29,7 @@ Neither plan includes Family Sharing. The price, billing period and any free tri
 
 **With a plan,** everything in the app works: scanning, importing, text recognition and search, signing, folders, and saving, sharing and exporting your documents.
 
-**Without a plan,** if you used an earlier version of the app or your plan has ended, the app shows your library, and you can still delete documents and folders and open Settings (to restore a purchase, manage your subscription, read these terms and the privacy policy, or delete your account). Opening, scanning, importing, signing, searching, renaming, moving, merging, sharing and saving need a plan.
+**Without a plan,** if you have documents from an earlier version of the app or your plan has ended, the app shows your library: you can browse your folders, delete documents and folders, and open Settings (to restore a purchase, manage your subscription, read these terms and the privacy policy, or delete your account). Opening a document, scanning, importing, signing, searching, creating folders, renaming, moving, merging, sharing and saving need a plan.
 
 **Older purchases.** Earlier versions of the app sold other plans. They keep working and unlock everything a plan does: **Lifetime** (version 1.1.0), a one-time purchase with nothing to renew; and the earlier **Weekly** and **Yearly** subscriptions, which keep renewing until you cancel them. None of them includes Family Sharing.
 
