@@ -2,7 +2,7 @@
 
 **Contact:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
-PDF Scanner App: OCR & Search (PDF Scanner on your Home Screen) scans paper into clean multi-page PDFs, reads the text on every page on your iPhone or iPad, and lets you search the words inside your scans, file them in folders, and share a PDF or JPG. Email us any time; we aim to reply within three business days.
+PDF Scanner (on the App Store as PDF Scanner: Signature Creator from version 1.2.0) scans paper into clean multi-page PDFs, reads the text on every page on your iPhone or iPad, lets you sign PDFs and scans, and lets you search the words inside your documents, file them in folders, and share a PDF or JPG. Email us any time; we aim to reply within three business days.
 
 ## Common questions
 
@@ -16,7 +16,7 @@ Signing in lets us contact you about the app: if something breaks, or to hear wh
 
 ### Do I need to pay?
 
-Only to export more than 3 documents. Scanning, editing, searching and keeping documents in the app are free, with no limit, and your first 3 documents go out as free exports (exporting one of them again is free). After that, exporting another document needs the free trial or a plan: **Weekly**, an auto-renewing subscription with a 3-day free trial for eligible new subscribers, or **Lifetime**, paid once. If the Weekly plan can't be loaded, the app shows **Yearly** instead: an auto-renewing subscription with a 7-day free trial for eligible new subscribers. No plan includes Family Sharing. The price and any trial are shown in the app before you confirm. The full terms are in the [terms of use](/pdf-scanner/terms/).
+Yes. The first time you open the app you can try it on one document: scan it, or open a PDF, a photo or a scan and place a signature you draw. Saving, sharing or exporting it, and everything else in the app, needs a subscription: **Yearly**, an auto-renewing subscription with a 7-day free trial for eligible new subscribers, or **Weekly**, an auto-renewing subscription with no free trial. An older Lifetime purchase or subscription from an earlier version keeps working. No plan includes Family Sharing. The price and any trial are shown in the app before you confirm. The full terms are in the [terms of use](/pdf-scanner/terms/).
 
 ### How do I cancel my subscription?
 
@@ -33,7 +33,7 @@ Sign in with the Apple Account that bought it, open the app and tap **Restore** 
 
 ### My plan ended. Are my documents gone?
 
-No. They are still on your iPhone or iPad, untouched, and you can keep scanning and opening them. Exporting a document that hasn't left the app yet uses any free exports you have left, then needs a plan again.
+No. They are still on your iPhone or iPad, untouched, with your saved signatures. The app shows your library, and you can delete documents and open Settings; opening, scanning, signing and sharing need a plan again.
 
 ### How do I get a refund?
 
@@ -53,7 +53,7 @@ Delete a document in the library. Deleting a folder moves its documents out of t
 
 ### What does the app collect?
 
-Your scans, their text and your searches are not sent to us (a crash report's error message could still include part of a document's name). The app sends usage events with a random identifier and technical details and, from 1.1.0, masked screen recordings to PostHog, and your App Store purchase records to RevenueCat so it can unlock your plan. From version 1.1.0 it sends a crash report to PostHog when the app crashes, and if you sign in, your email address and, if you share it, your name are stored with Google Firebase so we can contact you about the app; they never go to PostHog or RevenueCat. See the [privacy policy](/pdf-scanner/privacy/).
+Your scans, their text, your signatures and your searches are not sent to us (a crash report's error message could still include part of a document's name). The app sends usage events with a random identifier and technical details and, from 1.1.0, masked screen recordings to PostHog, and your App Store purchase records to RevenueCat so it can unlock your plan. From version 1.1.0 it sends a crash report to PostHog when the app crashes, and if you sign in, your email address and, if you share it, your name are stored with Google Firebase so we can contact you about the app; they never go to PostHog or RevenueCat. See the [privacy policy](/pdf-scanner/privacy/).
 
 ## Report a problem
 

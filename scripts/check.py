@@ -112,14 +112,9 @@ NATIVE_DISCLOSURES = {
 }
 
 
-# The only phrases in which the Scanner pages may say "free" outside "free trial" (paywall v2, 2026-11-06).
-SCANNER_FREE_PHRASES = [
-    'keeping documents in the app are free, with no limit', 'Exporting is free for your first 3 documents',
-    'uses one of 3 free exports', 'exporting the same document again is free', 'go out as free exports',
-    'exporting one of them again is free', 'uses any free exports you have left', 'uses one of your free exports',
-    'Scanning is free, and so are your first 3 exported documents', 'scanning and 3 exported documents are free',
-    'uses one of the free exports',
-]
+# The only phrases in which the Scanner pages may say "free" outside "free trial": since 1.2.0 (2026-11-29) nothing in
+# the app is free, so only the privacy page's dated history of 1.1.0's free exports.
+SCANNER_FREE_PHRASES = ['scanning and 3 exported documents are free', 'uses one of the free exports']
 
 
 def check_native(docs):
@@ -162,8 +157,7 @@ def check_native(docs):
         text = ' '.join(docs[ROOT / f'pdf-scanner/{page}index.html'].words)
         assert not re.search(r'stays? on your (iphone|device)', text, re.I), f'pdf-scanner/{key}: claims it stays on the device (iCloud Backup may copy it)'
         assert not re.search(r'\b(secure|security|encrypted|unlimited|HIPAA|bank-grade)\b|protected by', text, re.I), f'pdf-scanner/{key}: banned word'
-        # Paywall v2 (2026-11-06): scanning and 3 exports are free. "free" may say only that, in these exact phrases
-        # (as the app's StoreCopyTests pin its store text), and the trial; never sell the app as free.
+        # "free" only in the trial wording and the dated history above; never sell the app as free.
         for allowed in SCANNER_FREE_PHRASES:
             text = text.replace(allowed, '')
         assert not re.search(r'\bfree\b(?! trial)', text, re.I), f'pdf-scanner/{key}: "free" outside the trial and free-export wording'
@@ -178,11 +172,20 @@ def check_native(docs):
         assert phrase in scanner['privacy'], f'pdf-scanner/privacy: lost sign-in or crash disclosure: {phrase}'
     assert 'Signing in with Apple or Google is optional' in scanner['terms'], 'pdf-scanner/terms: lost the optional sign-in line'
     assert 'signing in with Apple or Google is optional' in scanner['support'], 'pdf-scanner/support: lost the optional sign-in answer'
-    # Paywall v2 (2026-11-06): Weekly (3-day trial) or Lifetime, with Yearly (7-day trial) only when Weekly can't load.
-    for key in ('terms', 'support'):
-        for phrase in ['3-day free trial', '7-day free trial', "instead of Weekly only if the Weekly plan can't be loaded"
-                       if key == 'terms' else "If the Weekly plan can't be loaded, the app shows Yearly instead"]:
-            assert phrase in scanner[key], f'pdf-scanner/{key}: lost the plan wording: {phrase}'
+    # 1.2.0 (CR-004 §4, 2026-11-29): Yearly with a 7-day trial and Weekly with none, no Lifetime and no free exports
+    # sold; signing is ink on the page, never sold as a certificate signature; no Signer or eSign names.
+    for key, phrases in (('terms', ['7-day free trial', 'It has no free trial', 'not a certificate-based digital signature',
+                                    'Settings → Signatures']),
+                         ('support', ['7-day free trial', 'with no free trial']),
+                         ('privacy', ['not a certificate-based digital signature', 'Settings → Signatures'])):
+        for phrase in phrases:
+            assert phrase in scanner[key], f'pdf-scanner/{key}: lost the 1.2.0 plan or signing wording: {phrase}'
+    for key, text in scanner.items():
+        assert not re.search(r'3-day free trial|3 free exports|free for your first|\bSigner\b|\beSign\b|legally binding'
+                             r"|instead of Weekly only if|If the Weekly plan can't be loaded", text, re.I), \
+            f'pdf-scanner/{key}: 1.1.0 plan wording or a banned signing word'
+        assert not re.search(r'digital signature', text.replace('not a certificate-based digital signature', ''), re.I), \
+            f'pdf-scanner/{key}: "digital signature" outside "not a certificate-based digital signature"'
     for key, text in scanner.items():
         assert not re.search(r'no account and no sign-up|there is no login|no account of its own|do not collect crash reports'
                              r'|never asks for your name|we do not collect your name|six types of data|no event ever contains', text, re.I), \
