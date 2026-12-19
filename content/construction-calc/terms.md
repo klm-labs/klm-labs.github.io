@@ -1,6 +1,6 @@
 # Fraction Feet Inch Calculator Terms of Use
 
-**Effective date:** 2026-11-28
+**Effective date:** 2026-12-19
 
 **Contact:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
@@ -27,7 +27,7 @@ Neither plan includes Family Sharing. **Older purchases:** Lifetime, a one-time 
 
 The price, billing period and any free trial are shown in the app before you confirm a purchase. Prices are set through the App Store in your local currency, may include local taxes, and are the ones shown to you at purchase.
 
-**Free trial.** The Yearly plan includes a 7-day free trial for eligible new subscribers. Apple decides eligibility; generally, one trial per Apple Account for this app's subscription. When the trial ends, the Yearly subscription starts and you are charged unless you cancel **at least 24 hours before the trial ends**. If you allow notifications, the app can remind you 2 days before the trial ends.
+**Free trial.** The Yearly plan includes a 3-day free trial for eligible new subscribers. Apple decides eligibility; generally, one trial per Apple Account for this app's subscription. When the trial ends, the Yearly subscription starts and you are charged unless you cancel **at least 24 hours before the trial ends**. If you allow notifications, the app can remind you 2 days before the trial ends.
 
 **Payment and automatic renewal.** Payment is charged to your Apple Account when you confirm a purchase, or when a free trial ends. The Yearly subscription renews automatically each year, and the Weekly subscription each week, at the then-current price unless you cancel it at least 24 hours before the end of the current period. Your account is charged for the renewal within the 24 hours before the period ends. If a price changes, Apple tells you in advance and asks for your agreement where its rules require it. If a renewal payment fails, Apple retries it, and you keep access for up to 16 days while it does.
 

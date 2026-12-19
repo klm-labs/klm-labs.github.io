@@ -16,7 +16,7 @@ Signing in lets us contact you about the app: if something breaks, or to hear wh
 
 ### Do I need to pay?
 
-Yes. Every feature needs the free trial or a plan: **Yearly**, an auto-renewing subscription with a 7-day free trial for eligible new subscribers, or **Lifetime**, paid once with Family Sharing. The price and any trial are shown in the app before you confirm. The full terms are in the [terms of use](/construction-calc/terms/).
+Yes. Every feature needs the free trial or a plan: **Yearly**, an auto-renewing subscription with a 3-day free trial for eligible new subscribers, or **Weekly**, an auto-renewing subscription with no free trial. The price and any trial are shown in the app before you confirm. Lifetime, a one-time purchase sold by earlier versions of the app, is no longer sold; if you bought it, your purchase stays valid. The full terms are in the [terms of use](/construction-calc/terms/).
 
 ### How do I cancel my subscription?
 
@@ -33,7 +33,7 @@ Sign in with the Apple Account that bought it, open the app and tap **Restore** 
 
 ### Can my family use my purchase?
 
-Lifetime includes Family Sharing: members of your Apple Family Sharing group can restore it on their own devices. The Yearly plan is not shared.
+An older Lifetime purchase includes Family Sharing: members of your Apple Family Sharing group can restore it on their own devices. The Yearly and Weekly plans are not shared.
 
 ### How do I get a refund?
 

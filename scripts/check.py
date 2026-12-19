@@ -99,17 +99,20 @@ NATIVE_ROUTES = [f'{slug}/{key}/index.html' for slug in ('construction-calc', 'p
                 ['construction-calc/index.html', 'construction-calc/es/index.html', 'pdf-esign/index.html', 'pdf-scanner/index.html', 'desk-clock/index.html']
 EULA = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/'
 NATIVE_DISCLOSURES = {
-    'en': {'terms': ['renews automatically', '7-day free trial', 'at least 24 hours before', 'Restore',
+    'en': {'terms': ['renews automatically', 'at least 24 hours before', 'Restore',
                      'Deleting the app does not cancel a subscription.', 'reportaproblem.apple.com', 'Standard EULA'],
            'privacy': ['PostHog', 'RevenueCat', 'KLM Labs never receives or stores your card or bank details',
                        'IP address', 'never reads your device\'s GPS'],
            'support': ['Cancel Subscription', 'Restore', 'reportaproblem.apple.com']},
-    'es': {'terms': ['se renueva automáticamente', '7 días de prueba gratis', 'al menos 24 horas antes', 'Restaurar',
+    'es': {'terms': ['se renueva automáticamente', 'al menos 24 horas antes', 'Restaurar',
                      'Eliminar la app no cancela una suscripción.', 'reportaproblem.apple.com', 'EULA estándar'],
            'privacy': ['PostHog', 'RevenueCat', 'KLM Labs nunca recibe ni guarda los datos de tu tarjeta ni de tu banco',
                        'dirección IP', 'nunca lee el GPS de tu dispositivo'],
            'support': ['Cancelar suscripción', 'Restaurar', 'reportaproblem.apple.com']},
 }
+# The Yearly trial each app's terms must state (en, es). Calc 1.3.x: 3 days (S-126, 2026-12-19); the others: 7 days.
+TRIAL_DISCLOSURE = {'construction-calc': {'en': '3-day free trial', 'es': '3 días de prueba gratis'}}
+DEFAULT_TRIAL = {'en': '7-day free trial', 'es': '7 días de prueba gratis'}
 
 
 # The only phrases in which the Scanner pages may say "free" outside "free trial": since 1.2.0 (2026-11-29) nothing in
@@ -127,6 +130,13 @@ def check_native(docs):
         text = ' '.join(' '.join(doc.words).split())
         for phrase in NATIVE_DISCLOSURES[lang][key]:
             assert phrase in text, f'{route}: lost disclosure: {phrase}'
+        if key == 'terms':
+            trial = TRIAL_DISCLOSURE.get(parts[0], DEFAULT_TRIAL)[lang]
+            assert trial in text, f'{route}: lost disclosure: {trial}'
+        if parts[0] == 'construction-calc':
+            # 1.3.x sells Yearly (3-day trial) and Weekly; Lifetime is an older purchase only.
+            assert not re.search(r'7-day|7 días', text), f'{route}: names the old 7-day trial'
+            assert not re.search(r'or \*?\*?Lifetime\*?\*?, paid once|a one-time Lifetime purchase\.|o \*?\*?De por vida\*?\*?, un pago único|una compra única De por vida\.', text), f'{route}: sells Lifetime'
         if key == 'terms':
             assert EULA in doc.refs, f'{route}: lost the Standard EULA link'
         assert 'mailto:klm.labs.inc@gmail.com' in doc.refs, f'{route}: lost the support address'

@@ -16,7 +16,7 @@ Iniciar sesión nos permite escribirte sobre la app: si algo falla o para saber 
 
 ### ¿Tengo que pagar?
 
-Sí. Todas las funciones requieren la prueba gratis o un plan: **Anual**, una suscripción de renovación automática con 7 días de prueba gratis para nuevos suscriptores que califiquen, o **De por vida**, un pago único que incluye Compartir en familia. El precio y cualquier prueba se muestran en la app antes de que confirmes. Los términos completos están en los [términos de uso](/construction-calc/es/terms/).
+Sí. Todas las funciones requieren la prueba gratis o un plan: **Anual**, una suscripción de renovación automática con 3 días de prueba gratis para nuevos suscriptores que califiquen, o **Semanal**, una suscripción de renovación automática sin prueba gratis. El precio y cualquier prueba se muestran en la app antes de que confirmes. De por vida, una compra única que vendían versiones anteriores de la app, ya no está a la venta; si la compraste, tu compra sigue siendo válida. Los términos completos están en los [términos de uso](/construction-calc/es/terms/).
 
 ### ¿Cómo cancelo mi suscripción?
 
@@ -33,7 +33,7 @@ Inicia sesión con la cuenta de Apple con la que compraste, abre la app y toca *
 
 ### ¿Mi familia puede usar mi compra?
 
-De por vida incluye Compartir en familia: los miembros de tu grupo de Compartir en familia de Apple pueden restaurarla en sus propios dispositivos. El plan Anual no se comparte.
+Una compra De por vida anterior incluye Compartir en familia: los miembros de tu grupo de Compartir en familia de Apple pueden restaurarla en sus propios dispositivos. Los planes Anual y Semanal no se comparten.
 
 ### ¿Cómo pido un reembolso?
 

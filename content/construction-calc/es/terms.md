@@ -1,6 +1,6 @@
 # Términos de uso de Calculadora de Pies y Pulgadas
 
-**Fecha de entrada en vigor:** 28 de noviembre de 2026
+**Fecha de entrada en vigor:** 19 de diciembre de 2026
 
 **Contacto:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
@@ -27,7 +27,7 @@ Ningún plan incluye Compartir en familia. **Compras anteriores:** De por vida, 
 
 El precio, el periodo de cobro y cualquier prueba gratis se muestran en la app antes de que confirmes una compra. Los precios los fija el App Store en tu moneda local, pueden incluir impuestos locales y son los que ves al comprar.
 
-**Prueba gratis.** El plan Anual incluye 7 días de prueba gratis para nuevos suscriptores que califiquen. Apple decide quién califica; en general, una prueba por cuenta de Apple para la suscripción de esta app. Cuando termina la prueba, empieza la suscripción Anual y se te cobra, a menos que canceles **al menos 24 horas antes de que termine la prueba**. Si permites las notificaciones, la app puede avisarte 2 días antes de que termine la prueba.
+**Prueba gratis.** El plan Anual incluye 3 días de prueba gratis para nuevos suscriptores que califiquen. Apple decide quién califica; en general, una prueba por cuenta de Apple para la suscripción de esta app. Cuando termina la prueba, empieza la suscripción Anual y se te cobra, a menos que canceles **al menos 24 horas antes de que termine la prueba**. Si permites las notificaciones, la app puede avisarte 2 días antes de que termine la prueba.
 
 **Pago y renovación automática.** El pago se carga a tu cuenta de Apple cuando confirmas una compra o cuando termina una prueba gratis. La suscripción Anual se renueva automáticamente cada año, y la Semanal cada semana, al precio vigente, a menos que la canceles al menos 24 horas antes de que termine el periodo actual. La renovación se cobra a tu cuenta dentro de las 24 horas previas al final del periodo. Si un precio cambia, Apple te avisa con anticipación y te pide tu aceptación cuando sus reglas lo exigen. Si falla el pago de una renovación, Apple lo vuelve a intentar y conservas el acceso hasta 16 días mientras tanto.
 
