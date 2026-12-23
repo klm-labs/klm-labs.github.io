@@ -1,6 +1,6 @@
 # Fraction Feet Inch Calculator Privacy Policy
 
-**Effective date:** 2026-12-19
+**Effective date:** 2026-12-23
 
 **Contact:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
@@ -13,7 +13,7 @@ Fraction Feet Inch Calculator is made by KLM Labs. On your Home Screen it appear
 - **Usage analytics with a random identifier.** The App Store version sends usage events, such as "a tool was opened", to PostHog, together with technical details about the app and device, and from version 1.1.0 a report when the app crashes. An approximate location (country and city) is worked out from your internet address, which PostHog does not store. No event ever includes a calculation, input or answer.
 - **Screen recordings, from version 1.0.2.** The App Store version also records the app's screens as you use them and where you tap. The recordings show the app's own words and numbers, including the calculator; the boxes you type into in the tools are masked on your device (see below).
 - **Purchases are handled by Apple.** We never see your card or bank details. RevenueCat receives your App Store purchase records so the app can unlock and restore your plan.
-- **In the App Store's privacy details,** the app lists these types of data, all linked to you and none used for tracking: User ID, Device ID, Product Interaction, Other Usage Data, Purchase History and Coarse Location; for the screen recordings from version 1.0.2, Other User Content; from version 1.1.0, Crash Data for the crash reports and Other Diagnostic Data for the event sent when the app can't open your history's storage; and from version 1.2.0, if you sign in, Email Address and Name.
+- **Types of data the app collects,** all linked to you and none used for tracking: User ID, Device ID, Product Interaction, Other Usage Data, Purchase History and Coarse Location; for the screen recordings from version 1.0.2, Other User Content; from version 1.1.0, Crash Data for the crash reports and Other Diagnostic Data for the event sent when the app can't open your history's storage; and from version 1.2.0, if you sign in, Email Address and Name.
 - **No ads and no tracking.** We do not sell data, show adverts, use an advertising identifier, or track you across other apps and websites.
 
 ## What is stored on your device
@@ -30,7 +30,7 @@ From version 1.2.0 the app offers sign-in with Apple or Google: on a page after 
 
 **Where it is kept.** Your email address and name are stored with Google Firebase Authentication, in a project run by KLM Labs; Google processes them for us. Firebase also keeps whether you used Apple or Google, and when you first and last signed in. There is no separate backup. Apple or Google handles the sign-in itself under its own privacy policy.
 
-**Why.** Only so KLM Labs (Mayank, who makes the app) can contact you about the app: if something breaks, or to hear what you think. We never sell your email address or name, and we never use them for ads.
+**Why.** So KLM Labs (Mayank, who makes the app) can contact you about the app: if something breaks, or to hear what you think. We may also email you tips and member offers, as the sign-up page says; to stop them, email [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com). We never sell your email address or name, and we never share them with advertisers.
 
 **Who never gets it.** Your email address and name are never sent to PostHog or RevenueCat. RevenueCat gets only a random account ID that links your purchases to your account, and whether the app came from the App Store or TestFlight. RevenueCat passes that account ID on to PostHog with the purchase events described below, so we can match those events to your account.
 
@@ -122,4 +122,4 @@ Depending on where you live, you may have further rights over personal data, suc
 
 ## Changes to this policy
 
-If the app's data practices change, we will update this policy and the App Store privacy details before that version is released. The effective date at the top shows the latest change. 2026-10-21: screen recordings, from version 1.0.2 (see "Product analytics"). 2026-10-29: the app runs on iPhone and iPad, and sends crash reports and more usage events, from version 1.1.0 (see "Product analytics"). 2026-10-30: optional sign-in with Apple or Google, from version 1.2.0 (see "Signing in with Apple or Google"). 2026-11-07: the sign-in page comes after a purchase, a started free trial or a restore, and an event when the app asks for Apple's rating prompt, from version 1.2.0 (see "Product analytics"). 2026-12-19: the plans are Yearly and Weekly, and Lifetime is no longer sold, from version 1.3.0 (see "Purchases and subscriptions"). Questions: [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com).
+If the app's data practices change, we will update this policy and the App Store privacy details before that version is released. The effective date at the top shows the latest change. 2026-10-21: screen recordings, from version 1.0.2 (see "Product analytics"). 2026-10-29: the app runs on iPhone and iPad, and sends crash reports and more usage events, from version 1.1.0 (see "Product analytics"). 2026-10-30: optional sign-in with Apple or Google, from version 1.2.0 (see "Signing in with Apple or Google"). 2026-11-07: the sign-in page comes after a purchase, a started free trial or a restore, and an event when the app asks for Apple's rating prompt, from version 1.2.0 (see "Product analytics"). 2026-12-19: the plans are Yearly and Weekly, and Lifetime is no longer sold, from version 1.3.0 (see "Purchases and subscriptions"). 2026-12-23: this policy now says that, if you sign in, we may email you tips and member offers (see "Signing in with Apple or Google"), and its list of data types no longer refers to the App Store page. Questions: [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com).

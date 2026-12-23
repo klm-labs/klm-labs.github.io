@@ -8,7 +8,7 @@ Invoice Maker is an offline tool for creating professional invoice and estimate 
 
 ### Do I need an account or an internet connection?
 
-No account. Creating and saving invoices works offline, with no cloud sync or login. Subscribing, restoring purchases and the first subscription check need a connection; after that, the app uses the store's saved answer when you are offline. When a connection is available, native builds check for app updates, builds configured for subscriptions check your subscription through RevenueCat, and builds with a bundled analytics key collect analytics automatically, with no setting to turn it off. See the [privacy policy](/invoice-creator/privacy/) for what is collected.
+You don’t need an account. Signing in with Apple or Google is optional; the app offers it after you buy, start a free trial or restore a purchase, and in **Settings → Account**. Creating and saving invoices works offline, with no cloud sync. Buying, signing in, restoring purchases and the first subscription check need a connection; after that, the app uses the store's saved answer when you are offline. When a connection is available, native builds check for app updates, builds configured for subscriptions check your subscription through RevenueCat, and builds with a bundled analytics key collect analytics automatically, with no setting to turn it off. See the [privacy policy](/invoice-creator/privacy/) for what is collected.
 
 ### What can I put on an invoice or estimate?
 
@@ -28,7 +28,7 @@ No. Sharing does not change a document's status. Use **Mark sent** when you deci
 
 ### Where is my data stored, and how do I delete it?
 
-Your business details, clients, documents, and a selected logo stay on your device. To remove the app's local data from a device, uninstall Invoice Maker. There is no account or server copy of your documents. Uninstalling does not delete analytics, update-service or subscription records, and does not cancel a subscription; see the [privacy policy](/invoice-creator/privacy/) to request information or deletion.
+Your business details, clients, documents, and a selected logo stay on your device. To remove the app's local data from a device, uninstall Invoice Maker. There is no server copy of your documents, even if you sign in. If you signed in, delete your account in **Settings → Account → Delete my account**; it does not cancel a subscription. Uninstalling does not delete your account, or analytics, update-service or subscription records, and does not cancel a subscription; see the [privacy policy](/invoice-creator/privacy/) to request information or deletion.
 
 ### Will I be able to choose a business-logo photo?
 
@@ -36,13 +36,13 @@ Yes. Choose an image from your device's photo library in Business profile or dur
 
 ## Subscriptions
 
-### Do I need a subscription?
+### Do I need to buy a plan?
 
-Yes. After first-run setup, Invoice Maker needs an active Invoice Maker Pro subscription or free trial. Choose a yearly plan, which includes a 7-day free trial for eligible new subscribers, or a monthly plan. The price and any trial are shown in the app before you confirm. Subscriptions renew automatically until you cancel. The full terms are in the [terms of use](/invoice-creator/terms/).
+Finishing setup, and using the app after it, needs Invoice Maker Pro. Choose Weekly, a subscription with a 3-day free trial for eligible new subscribers, or Lifetime, a one-time purchase that does not renew. If you already have a Yearly or Monthly plan, it keeps renewing until you cancel it. The price and any trial are shown in the app before you confirm. The full terms are in the [terms of use](/invoice-creator/terms/).
 
 ### How do I cancel?
 
-Cancel in your store account; the app cannot cancel for you.
+Cancel in your store account; the app cannot cancel for you. Lifetime does not renew, so there is nothing to cancel.
 
 - **iPhone or iPad:** open Settings, tap your name, then Subscriptions, choose Invoice Maker and tap Cancel Subscription. To avoid a charge, cancel at least 24 hours before a free trial or the current period ends.
 - **Android:** open the Google Play Store, go to Payments & subscriptions, then Subscriptions, choose Invoice Maker and tap Cancel subscription.
@@ -59,7 +59,7 @@ Apple and Google handle all payments, so refunds go through them. For the App St
 
 ### What happens to my invoices if my subscription ends?
 
-They stay on your device. The next time the app starts, it shows the subscribe screen, and your invoices, estimates and clients stay locked until you subscribe again or restore an active subscription. Uninstalling the app deletes them.
+They stay on your device. The next time the app starts, it shows the subscribe screen, and your invoices, estimates and clients stay locked until you buy a plan again or restore an active purchase. Uninstalling the app deletes them.
 
 ### The app says “Couldn’t check your subscription”.
 

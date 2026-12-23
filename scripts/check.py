@@ -80,7 +80,7 @@ def main():
     # Paid launch (2026-09-23): the app sells auto-renewing subscriptions, so the
     # FB-078 free-app wording is now false and the store-required disclosures must stay.
     assert not re.search(r'free to use|sells nothing|no in-app purchases', terms, re.I), 'Free-app wording regressed'
-    for phrase in ['renews automatically', '7-day free trial', 'at least 24 hours before', 'Restore purchases',
+    for phrase in ['renews automatically', '3-day free trial', 'at least 24 hours before', 'Restore purchases',
                    'Deleting the app does not cancel a subscription.', 'reportaproblem.apple.com',
                    'Standard End User Licence Agreement', 'KLM Labs never sees your card or bank details']:
         assert phrase in terms, f'Terms lost subscription disclosure: {phrase}'

@@ -1,6 +1,6 @@
 # Flip Clock: Big Digital Alarm Privacy Policy
 
-**Effective date:** 2026-11-07
+**Effective date:** 2026-12-23
 
 **Contact:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
@@ -36,7 +36,7 @@ From version 1.1.0 the app offers sign-in with Apple or Google: on a page after 
 
 **Where it is kept.** Your email address and name are stored with Google Firebase Authentication, in a project run by KLM Labs; Google processes them for us. Firebase also keeps whether you used Apple or Google, and when you first and last signed in. There is no separate backup. Apple or Google handles the sign-in itself under its own privacy policy.
 
-**Why.** Only so KLM Labs (Mayank, who makes the app) can contact you about the app: if something breaks, or to hear what you think. We never sell your email address or name, and we never use them for ads.
+**Why.** So KLM Labs (Mayank, who makes the app) can contact you about the app: if something breaks, or to hear what you think. We may also email you tips and member offers, as the sign-up page says; to stop them, email [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com). We never sell your email address or name, and we never share them with advertisers.
 
 **Who never gets it.** Your email address and name are never sent to PostHog or RevenueCat. RevenueCat gets only a random account ID that links your purchases to your account, and whether the app came from the App Store or TestFlight. RevenueCat passes that account ID on to PostHog with the purchase events described below, so we can match those events to your account.
 
@@ -128,4 +128,4 @@ Depending on where you live, you may have further rights over personal data, suc
 
 ## Changes to this policy
 
-If the app's data practices change, we will update this policy and the App Store privacy details before that version is released. The effective date at the top shows the latest change. 2026-10-21: screen recordings, from version 1.0.1 (see "Product analytics"). 2026-11-02: optional sign-in with Apple or Google, and crash reports, from version 1.1.0 (see "Signing in with Apple or Google" and "Product analytics"). 2026-11-07: from version 1.1.0 the clock is free and Clock Pro is a one-time purchase, the sign-in page comes after a purchase or a restore, and an event when the app asks for Apple's rating prompt (see "Purchases and subscriptions" and "Ratings"). Questions: [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com).
+If the app's data practices change, we will update this policy and the App Store privacy details before that version is released. The effective date at the top shows the latest change. 2026-10-21: screen recordings, from version 1.0.1 (see "Product analytics"). 2026-11-02: optional sign-in with Apple or Google, and crash reports, from version 1.1.0 (see "Signing in with Apple or Google" and "Product analytics"). 2026-11-07: from version 1.1.0 the clock is free and Clock Pro is a one-time purchase, the sign-in page comes after a purchase or a restore, and an event when the app asks for Apple's rating prompt (see "Purchases and subscriptions" and "Ratings"). 2026-12-23: this policy now says that, if you sign in, we may email you tips and member offers (see "Signing in with Apple or Google"). Questions: [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com).

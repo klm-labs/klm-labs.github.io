@@ -1,10 +1,12 @@
 # Invoice Maker Terms of Use
 
-**Effective date:** 2026-09-23
+**Effective date:** 2026-12-23
 
 **Contact:** [klm.labs.inc@gmail.com](mailto:klm.labs.inc@gmail.com)
 
-**What changed.** Invoice Maker now offers auto-renewing subscriptions through the App Store and Google Play. This revision replaces the former free-app section with subscription, free-trial, renewal, cancellation, restore and refund terms, and explains what happens to your documents when a subscription ends. Invoice Creator is now called Invoice Maker. Nothing else about the app, your data or your subscription changed.
+**What changed.** The plans on sale are now Weekly, with a 3-day free trial, and Lifetime, a one-time purchase. Yearly and Monthly are no longer sold in the current app; if you have one, it carries on as before. You can now sign in with Apple or Google if you want to. Nothing else in these terms changed.
+
+**Previous revision (2026-09-23).** Invoice Maker began offering auto-renewing subscriptions through the App Store and Google Play, and Invoice Creator was renamed Invoice Maker.
 
 Invoice Maker is made by KLM Labs. These terms describe the agreement between you and KLM Labs when you use the app. Please also read the [Privacy Policy](/invoice-creator/privacy/), which explains that your invoice and client data stays on your device and what the app collects, including for subscriptions.
 
@@ -18,30 +20,32 @@ You get a personal, non-exclusive, non-transferable licence to use Invoice Maker
 
 You may not resell, rent or redistribute the app itself, or use it to create documents that are fraudulent or unlawful.
 
-## Subscriptions
+## Subscriptions and Lifetime
 
-After first-run setup, Invoice Maker needs an active **Invoice Maker Pro** subscription or free trial. It gives you the whole app: creating, editing, previewing and sharing invoices and estimates, and keeping your clients.
+Finishing setup, and using Invoice Maker after it, needs **Invoice Maker Pro**: an active subscription, a free trial or the Lifetime purchase. It gives you the whole app: creating, editing, previewing and sharing invoices and estimates, and keeping your clients.
 
-**Plans and prices.** There is a yearly plan and a monthly plan. The price, billing period and any free trial are shown in the app before you confirm a purchase. In the United States the plans are US$39.99 a year and US$6.99 a month. Prices in other countries and currencies are set through the App Store or Google Play, may include local taxes, and are the ones shown to you at purchase.
+**Plans and prices.** There are two plans: **Weekly**, a subscription that renews every week, and **Lifetime**, a one-time purchase that does not renew. The price, billing period and any free trial are shown in the app before you confirm a purchase. Prices are set through the App Store or Google Play, may include local taxes, and are the ones shown to you at purchase.
 
-**Free trial.** The yearly plan includes a 7-day free trial for eligible new subscribers. Apple or Google decides eligibility; generally, one trial per store account. When the trial ends, the yearly subscription starts and you are charged unless you cancel before then. On the App Store, cancel at least 24 hours before the trial ends. The monthly plan has no free trial.
+**If you have a Yearly or Monthly plan.** Earlier versions of the app sold these. Your plan keeps renewing for the same period, and still gives you the whole app, until you cancel it. The renewal, cancellation, restore and refund terms below apply to it too, and a free trial you started with a Yearly plan runs for the length you were shown when you started it.
 
-**Payment and automatic renewal.** Payment is charged to your Apple Account (on the App Store) or your Google Play account when you confirm the purchase, or when a free trial ends. Your subscription renews automatically for the same period at the then-current price unless you cancel it before the renewal date. On the App Store, cancel at least 24 hours before the end of the current period; your account is charged for renewal within the 24 hours before the period ends. If a price changes, Apple or Google notifies you, and asks for your agreement where their rules require it.
+**Free trial.** The Weekly plan includes a 3-day free trial for eligible new subscribers. Apple or Google decides eligibility; generally, one trial per store account. When the trial ends, the weekly subscription starts and you are charged unless you cancel before then. On the App Store, cancel at least 24 hours before the trial ends. Lifetime has no free trial.
 
-**Cancelling.** Manage or cancel your subscription in your store account, not in the app:
+**Payment and automatic renewal.** Payment is charged to your Apple Account (on the App Store) or your Google Play account when you confirm the purchase, or when a free trial ends. Lifetime is charged once and does not renew. A subscription renews automatically for the same period at the then-current price unless you cancel it before the renewal date. On the App Store, cancel at least 24 hours before the end of the current period; your account is charged for renewal within the 24 hours before the period ends. If a price changes, Apple or Google notifies you, and asks for your agreement where their rules require it.
+
+**Cancelling.** Manage or cancel your subscription in your store account; the app cannot cancel it for you. Lifetime has nothing to cancel.
 
 - **iPhone or iPad:** open Settings, tap your name, then Subscriptions, choose Invoice Maker and tap Cancel Subscription.
 - **Android:** open the Google Play Store, go to Payments & subscriptions, then Subscriptions, choose Invoice Maker and tap Cancel subscription.
 
 Deleting the app does not cancel a subscription. After you cancel, you keep access until the end of the period you have already paid for. What happens when you cancel during a free trial follows the store’s rules.
 
-**Restoring.** Subscriptions belong to the Apple Account or Google Play account that bought them; Invoice Maker has no account of its own. After reinstalling, or on a new device signed in to the same store account, tap **Restore purchases** on the subscribe screen. A subscription bought on the App Store cannot be used on Android, and a Google Play subscription cannot be used on iPhone or iPad.
+**Restoring.** Purchases belong to the Apple Account or Google Play account that bought them, whether or not you sign in to the app; signing in does not move a purchase. After reinstalling, or on a new device signed in to the same store account, tap **Restore purchases** on the subscribe screen. A purchase made on the App Store cannot be used on Android, and a Google Play purchase cannot be used on iPhone or iPad.
 
 **Refunds.** Apple and Google process all payments; KLM Labs never sees your card or bank details and cannot charge or refund your store account directly. For App Store purchases, request a refund from Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). For Google Play purchases, follow [Google Play’s refund policies](https://support.google.com/googleplay/answer/2479637) or email us, and we will review what we can do through Google Play. Refunds follow the store’s policies and applicable law.
 
 **Checking your subscription.** The app checks your subscription each time it starts. It uses the store’s saved answer when you are offline; if there is none yet, it needs an internet connection to check. Subscribing and restoring also need a connection.
 
-**When a subscription ends.** Your invoices, estimates and clients stay on your device. The next time the app starts, it shows the subscribe screen, and your records stay locked until you subscribe again or restore an active subscription. Uninstalling the app deletes them.
+**When a subscription ends.** Your invoices, estimates and clients stay on your device. The next time the app starts, it shows the subscribe screen, and your records stay locked until you buy a plan again or restore an active purchase. Uninstalling the app deletes them.
 
 **Changes to plans.** We may change plans, prices or trial offers for new purchases. A change for existing subscribers is made through Apple or Google under their rules and notices.
 
