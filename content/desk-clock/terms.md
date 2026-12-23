@@ -18,17 +18,19 @@ You may not resell, rent or redistribute the app itself, or try to get around it
 
 ## Plans and payment
 
-The clock is free: the full-screen clock and its three faces, 12- or 24-hour time, the date and next-alarm lines, the default look, alarms, night mode and Settings work without a purchase; from version 1.2.0, so does the small Home Screen and StandBy widget. **Clock Pro** unlocks the extras: every other digit color, background and font, red digits at night, and the medium Home Screen and Lock Screen widgets. Since 18 December 2026 the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew. It does not include Family Sharing.
+The clock is free: the full-screen clock and its three faces, 12- or 24-hour time, the date and next-alarm lines, the default look, alarms, night mode and Settings work without a purchase; from version 1.2.0, so does the small Home Screen and StandBy widget. **Clock Pro** unlocks the extras: every other digit color, background and font, red digits at night, and the medium Home Screen widget and the Lock Screen widgets. Since 18 December 2026 the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew. It does not include Family Sharing.
 
 The price is shown in the app before you confirm the purchase. Prices are set through the App Store in your local currency, may include local taxes, and are the ones shown to you at purchase.
 
-**Plans we no longer sell.** If you have one of these, it keeps working and unlocks everything Clock Pro does:
+**Plans the current version no longer sells.** If you have one of these, it keeps working and unlocks everything Clock Pro does:
 
-- **Yearly** or **Weekly** from version 1.2.0: a subscription that renews each year or each week until you cancel it, without Family Sharing.
-- **Yearly** from version 1.0: a subscription that renews each year until you cancel it, and can be shared with your family through Apple's Family Sharing.
-- **Lifetime** from version 1.0: a one-time purchase, without Family Sharing.
+- **Yearly** or **Weekly**, bought in version 1.2.0 or later: a subscription that renews each year or each week until you cancel it, without Family Sharing.
+- **Yearly**, bought in version 1.0 or 1.0.1: a subscription that renews each year until you cancel it, and can be shared with your family through Apple's Family Sharing.
+- **Lifetime**, bought in version 1.0 or 1.0.1: a one-time purchase, without Family Sharing.
 
-**Free trials already started.** The Yearly plan came with a 7-day free trial for eligible new subscribers. If yours is still running, the Yearly subscription starts when it ends and you are charged, unless you cancel **at least 24 hours before the trial ends**. If you allow notifications, the app can remind you 2 days before the trial ends.
+If you still use version 1.0 or 1.0.1, its plans screen can still offer Yearly, with a 7-day free trial for eligible new subscribers, or Lifetime. These terms cover those purchases too.
+
+**Free trials of Yearly.** Apple decides who is eligible for a trial; generally it is one trial per Apple Account for this app's subscriptions. When a trial ends, the Yearly subscription starts and you are charged, unless you cancel **at least 24 hours before the trial ends**. If you allow notifications, the app can remind you 2 days before the trial ends.
 
 **Payment.** Payment for Clock Pro is charged to your Apple Account once, when you confirm the purchase.
 
@@ -37,7 +39,7 @@ The price is shown in the app before you confirm the purchase. Prices are set th
 **Cancelling a subscription.** Clock Pro is paid once, so there is nothing to cancel. Cancel a subscription in your Apple Account, not by deleting the app:
 
 - On your iPhone or iPad, open **Settings**, tap your name, then **Subscriptions**, choose the app and tap **Cancel Subscription**.
-- Or, in the app, open **Settings → Manage Subscription**.
+- Or, if the app shows it, open **Settings → Manage Subscription**. If you also own Clock Pro or Lifetime, use your Apple Account settings.
 
 Deleting the app does not cancel a subscription. After you cancel, you keep access until the end of the period you have already paid for. Buying Clock Pro does not cancel a subscription, and neither does a Lifetime purchase; cancel the subscription yourself so it does not renew.
 

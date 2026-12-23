@@ -153,12 +153,20 @@ def check_native(docs):
     assert 'Signing in with Apple or Google is optional' in clock['terms'], 'desk-clock/terms: lost the optional sign-in line'
     # One plan (Mayank, 2026-12-18): only Clock Pro, paid once, is sold. Yearly, Weekly and Lifetime stay for the people
     # who have them, with their renewal and cancelling terms.
-    for phrase in ['The clock is free', 'sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew',
-                   'Plans we no longer sell', 'and a Weekly subscription each week', 'at least 24 hours before the trial ends',
-                   'Buying Clock Pro does not cancel a subscription']:
-        assert phrase in clock['terms'], f'desk-clock/terms: lost the one-plan wording: {phrase}'
+    for key, phrases in {
+        'terms': ['The clock is free', 'the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew',
+                  'It does not include Family Sharing', "can be shared with your family through Apple's Family Sharing",
+                  'at least 24 hours before the trial ends', 'at the then-current price unless you cancel it at least 24 hours before the end of the current period',
+                  'If a price changes, Apple tells you in advance', 'If a renewal payment fails', 'Buying Clock Pro does not cancel a subscription',
+                  'reportaproblem.apple.com'],
+        'support': ['a plan the current version no longer sells', 'it renews until you cancel it'],
+        'privacy': ['The current version of the app sells one plan, Clock Pro, a one-time purchase'],
+    }.items():
+        for phrase in phrases:
+            assert phrase in clock[key], f'desk-clock/{key}: lost the one-plan wording: {phrase}'
     for key, text in clock.items():
-        assert not re.search(r'there are two plans|plan includes a 7-day', text, re.I), f'desk-clock/{key}: sells Yearly or Weekly'
+        assert not re.search(r'there are two plans|plan includes a 7-day|(choose|pick|buy|offers|sells) (Yearly|Weekly)|start (your|a) free trial', text, re.I), \
+            f'desk-clock/{key}: sells Yearly or Weekly'
     assert 'The clock, its three faces, alarms and night mode are free' in clock['support'], 'desk-clock/support: lost the free clock answer'
     for key, text in clock.items():
         assert not re.search(r'every feature[^.]*needs|start a free trial or restore|buy Clock Pro, subscribe', text, re.I), f'desk-clock/{key}: 1.1.0 offered a plan it does not sell'
