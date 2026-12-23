@@ -16,7 +16,7 @@ Signing in lets us contact you about the app: if something breaks, or to hear wh
 
 ### Do I need to pay?
 
-No. The clock, its three faces, alarms and night mode are free. **Clock Pro**, a one-time purchase, unlocks every other digit color, background and font, red digits at night, and the medium Home Screen widget and the Lock Screen widgets. The small widget is free from version 1.2.0. The price is shown in the app before you confirm. If you have a plan the current version no longer sells (Yearly, Weekly or Lifetime), it keeps working and includes everything in Clock Pro. The full terms are in the [terms of use](/desk-clock/terms/).
+No, from version 1.1.0. The clock, its three faces, alarms and night mode are free. If you still use version 1.0 or 1.0.1, update the app to get this. **Clock Pro**, a one-time purchase, unlocks every other digit color, background and font, red digits at night, and the medium Home Screen widget and the Lock Screen widgets. The small widget is free from version 1.2.0. The price is shown in the app before you confirm. If you have a plan the current version no longer sells (Yearly, Weekly or Lifetime), it keeps working and includes everything in Clock Pro. The full terms are in the [terms of use](/desk-clock/terms/).
 
 ### How do I cancel my subscription?
 
@@ -33,7 +33,7 @@ Sign in with the Apple Account that bought it, open the app and tap **Restore** 
 
 ### My plan ended. What happens to my alarms?
 
-Nothing: the clock, its three faces, your alarms and the small widget are free and keep working. Only the Clock Pro extras lock again, and the clock shows the free look; your saved look comes back when you buy Clock Pro or restore an active purchase.
+From version 1.1.0, nothing: the clock, its three faces and your alarms are free and keep working, and so does the small widget from version 1.2.0. Versions 1.0 and 1.0.1 show only the plans screen until you update. Only the Clock Pro extras lock again, and the clock shows the free look; your saved look comes back when you buy Clock Pro or restore an active purchase.
 
 ### How do I get a refund?
 

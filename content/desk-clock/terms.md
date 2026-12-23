@@ -18,9 +18,9 @@ You may not resell, rent or redistribute the app itself, or try to get around it
 
 ## Plans and payment
 
-The clock is free: the full-screen clock and its three faces, 12- or 24-hour time, the date and next-alarm lines, the default look, alarms, night mode and Settings work without a purchase; from version 1.2.0, so does the small Home Screen and StandBy widget. **Clock Pro** unlocks the extras: every other digit color, background and font, red digits at night, and the medium Home Screen widget and the Lock Screen widgets. Since 18 December 2026 the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew. It does not include Family Sharing.
+From version 1.1.0 the clock is free: the full-screen clock and its three faces, 12- or 24-hour time, the date and next-alarm lines, the default look, alarms, night mode and Settings work without a purchase; from version 1.2.0, so does the small Home Screen and StandBy widget. **Clock Pro** unlocks the extras: every other digit color, background and font, red digits at night, and the medium Home Screen widget and the Lock Screen widgets. Since 18 December 2026 the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew. It does not include Family Sharing.
 
-The price is shown in the app before you confirm the purchase. Prices are set through the App Store in your local currency, may include local taxes, and are the ones shown to you at purchase.
+The price, and for a subscription its billing period and any free trial, are shown in the app before you confirm a purchase. Prices are set through the App Store in your local currency, may include local taxes, and are the ones shown to you at purchase.
 
 **Plans the current version no longer sells.** If you have one of these, it keeps working and unlocks everything Clock Pro does:
 
@@ -28,11 +28,11 @@ The price is shown in the app before you confirm the purchase. Prices are set th
 - **Yearly**, bought in version 1.0 or 1.0.1: a subscription that renews each year until you cancel it, and can be shared with your family through Apple's Family Sharing.
 - **Lifetime**, bought in version 1.0 or 1.0.1: a one-time purchase, without Family Sharing.
 
-If you still use version 1.0 or 1.0.1, its plans screen can still offer Yearly, with a 7-day free trial for eligible new subscribers, or Lifetime. These terms cover those purchases too.
+**If you still use version 1.0 or 1.0.1.** In these versions the clock is not free: you need a plan or a free trial to use it. Their plans screen can still offer Yearly, with a 7-day free trial for eligible new subscribers, or Lifetime, and these terms cover those purchases too. When a plan ends, these versions show only the plans screen. Alarms that are already on can still ring; to stop them, tap **Turn off alarms** on that screen. Update the app to use the clock for free.
 
 **Free trials of Yearly.** Apple decides who is eligible for a trial; generally it is one trial per Apple Account for this app's subscriptions. When a trial ends, the Yearly subscription starts and you are charged, unless you cancel **at least 24 hours before the trial ends**. If you allow notifications, the app can remind you 2 days before the trial ends.
 
-**Payment.** Payment for Clock Pro is charged to your Apple Account once, when you confirm the purchase.
+**Payment.** Payment is charged to your Apple Account when you confirm a purchase, or when a free trial ends. Clock Pro and Lifetime are charged once.
 
 **Automatic renewal of older subscriptions.** A Yearly subscription renews automatically each year, and a Weekly subscription each week, at the then-current price unless you cancel it at least 24 hours before the end of the current period. Your account is charged for the renewal within the 24 hours before the period ends. If a price changes, Apple tells you in advance and asks for your agreement where its rules require it. If a renewal payment fails, Apple retries it for a while; your access ends when the period you paid for ends.
 
@@ -47,7 +47,7 @@ Deleting the app does not cancel a subscription. After you cancel, you keep acce
 
 **Refunds.** Apple handles all payments, so KLM Labs cannot charge or refund your account directly. To ask for a refund, go to [reportaproblem.apple.com](https://reportaproblem.apple.com). Refunds follow Apple's policies and the law where you live.
 
-**When a plan ends.** When a subscription or trial ends, or a purchase is refunded, the clock, its three faces, your alarms and the small widget keep working. The Pro extras lock again until you buy Clock Pro or restore an active plan or an earlier purchase; until then the clock shows the free look. Your saved look and settings stay in the app on your device and come back when you do.
+**When a plan ends.** From version 1.1.0, when a subscription or trial ends, or a purchase is refunded, the clock, its three faces and your alarms keep working, and from version 1.2.0 so does the small widget. The Pro extras lock again until you buy Clock Pro or restore an active plan or an earlier purchase; until then the clock shows the free look. Your saved look and settings stay in the app on your device and come back when you do.
 
 **Changes to plans.** We may change plans, prices or trial offers for new purchases. Changes for existing subscribers are made through Apple under its rules and notices.
 

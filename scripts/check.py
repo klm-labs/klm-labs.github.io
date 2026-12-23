@@ -154,7 +154,8 @@ def check_native(docs):
     # One plan (Mayank, 2026-12-18): only Clock Pro, paid once, is sold. Yearly, Weekly and Lifetime stay for the people
     # who have them, with their renewal and cancelling terms.
     for key, phrases in {
-        'terms': ['The clock is free', 'the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew',
+        'terms': ['From version 1.1.0 the clock is free', 'If you still use version 1.0 or 1.0.1',
+                  'Apple decides who is eligible for a trial', 'the current version of the app sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew',
                   'It does not include Family Sharing', "can be shared with your family through Apple's Family Sharing",
                   'at least 24 hours before the trial ends', 'at the then-current price unless you cancel it at least 24 hours before the end of the current period',
                   'If a price changes, Apple tells you in advance', 'If a renewal payment fails', 'Buying Clock Pro does not cancel a subscription',
@@ -165,8 +166,8 @@ def check_native(docs):
         for phrase in phrases:
             assert phrase in clock[key], f'desk-clock/{key}: lost the one-plan wording: {phrase}'
     for key, text in clock.items():
-        assert not re.search(r'there are two plans|plan includes a 7-day|(choose|pick|buy|offers|sells) (Yearly|Weekly)|start (your|a) free trial', text, re.I), \
-            f'desk-clock/{key}: sells Yearly or Weekly'
+        assert not re.search(r'there are two plans|plan includes a 7-day|(choose|pick|buy|offers|sells) (an? )?(Yearly|Weekly|Lifetime)|start (your|a) (\d+-day )?free trial', text, re.I), \
+            f'desk-clock/{key}: sells a plan the current version does not'
     assert 'The clock, its three faces, alarms and night mode are free' in clock['support'], 'desk-clock/support: lost the free clock answer'
     for key, text in clock.items():
         assert not re.search(r'every feature[^.]*needs|start a free trial or restore|buy Clock Pro, subscribe', text, re.I), f'desk-clock/{key}: 1.1.0 offered a plan it does not sell'
