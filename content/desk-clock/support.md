@@ -16,11 +16,11 @@ Signing in lets us contact you about the app: if something breaks, or to hear wh
 
 ### Do I need to pay?
 
-No. The clock, its three faces, alarms and night mode are free. **Clock Pro**, a one-time purchase, unlocks every other digit color, background and font, red digits at night, and the widgets. The price is shown in the app before you confirm. If you bought Yearly or Lifetime in version 1.0, it keeps working and includes everything in Clock Pro. The full terms are in the [terms of use](/desk-clock/terms/).
+No. The clock, its three faces, alarms and night mode are free. **Clock Pro**, a one-time purchase, unlocks every other digit color, background and font, red digits at night, and the medium Home Screen and Lock Screen widgets. The small widget is free from version 1.2.0. The price is shown in the app before you confirm. If you have a plan we no longer sell (Yearly, Weekly or Lifetime), it keeps working and includes everything in Clock Pro. The full terms are in the [terms of use](/desk-clock/terms/).
 
 ### How do I cancel my subscription?
 
-Clock Pro is paid once, so there is nothing to cancel. A Yearly subscription from version 1.0 is cancelled in your Apple Account; deleting the app does not cancel it.
+Clock Pro is paid once, so there is nothing to cancel. If you have a Yearly or Weekly subscription from before, it renews until you cancel it in your Apple Account; deleting the app does not cancel it, and neither does buying Clock Pro.
 
 - On your iPhone or iPad, open **Settings**, tap your name, then **Subscriptions**, choose the app and tap **Cancel Subscription**.
 - Or, in the app, open **Settings → Manage Subscription**.

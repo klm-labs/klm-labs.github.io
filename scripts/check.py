@@ -151,12 +151,14 @@ def check_native(docs):
                    'never sent to PostHog or RevenueCat', 'Crash reports, from version 1.1.0', 'Email Address and Name']:
         assert phrase in clock['privacy'], f'desk-clock/privacy: lost sign-in or crash disclosure: {phrase}'
     assert 'Signing in with Apple or Google is optional' in clock['terms'], 'desk-clock/terms: lost the optional sign-in line'
-    # Paywall v3 (1.2.0, 2026-11-28): the clock is free; Yearly (7-day trial) and Weekly (no trial), no Family Sharing;
-    # Clock Pro stays as an older one-time purchase.
-    for phrase in ['The clock is free', 'The Yearly plan includes a 7-day free trial', 'It has no free trial',
-                   'Neither plan includes Family Sharing', 'a one-time purchase with nothing to renew, without Family Sharing',
-                   'and the Weekly subscription each week']:
-        assert phrase in clock['terms'], f'desk-clock/terms: lost the 1.2.0 plans wording: {phrase}'
+    # One plan (Mayank, 2026-12-18): only Clock Pro, paid once, is sold. Yearly, Weekly and Lifetime stay for the people
+    # who have them, with their renewal and cancelling terms.
+    for phrase in ['The clock is free', 'sells one plan, Clock Pro: a one-time purchase, with no free trial and nothing to renew',
+                   'Plans we no longer sell', 'and a Weekly subscription each week', 'at least 24 hours before the trial ends',
+                   'Buying Clock Pro does not cancel a subscription']:
+        assert phrase in clock['terms'], f'desk-clock/terms: lost the one-plan wording: {phrase}'
+    for key, text in clock.items():
+        assert not re.search(r'there are two plans|plan includes a 7-day', text, re.I), f'desk-clock/{key}: sells Yearly or Weekly'
     assert 'The clock, its three faces, alarms and night mode are free' in clock['support'], 'desk-clock/support: lost the free clock answer'
     for key, text in clock.items():
         assert not re.search(r'every feature[^.]*needs|start a free trial or restore|buy Clock Pro, subscribe', text, re.I), f'desk-clock/{key}: 1.1.0 offered a plan it does not sell'
